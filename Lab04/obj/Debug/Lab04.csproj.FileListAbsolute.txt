@@ -1,0 +1,10 @@
+C:\Users\USUARIO\Desktop\C#\Lab04\bin\Debug\Lab04.exe.config
+C:\Users\USUARIO\Desktop\C#\Lab04\bin\Debug\Lab04.exe
+C:\Users\USUARIO\Desktop\C#\Lab04\bin\Debug\Lab04.pdb
+C:\Users\USUARIO\Desktop\C#\Lab04\obj\Debug\Lab04.csproj.AssemblyReference.cache
+C:\Users\USUARIO\Desktop\C#\Lab04\obj\Debug\Lab04.Form1.resources
+C:\Users\USUARIO\Desktop\C#\Lab04\obj\Debug\Lab04.Properties.Resources.resources
+C:\Users\USUARIO\Desktop\C#\Lab04\obj\Debug\Lab04.csproj.GenerateResource.cache
+C:\Users\USUARIO\Desktop\C#\Lab04\obj\Debug\Lab04.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\Desktop\C#\Lab04\obj\Debug\Lab04.exe
+C:\Users\USUARIO\Desktop\C#\Lab04\obj\Debug\Lab04.pdb
